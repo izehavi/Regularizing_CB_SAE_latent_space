@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training artifacts / local outputs
+ablation_plots/
+projet/
+projet_full_classical/
+projet_full_compare_fast/
+projet_full_ot/
+*.pt
+*.pth
+*.npz
+
+# Documents / references not meant for code repo
+*.pdf
+*.docx
+
